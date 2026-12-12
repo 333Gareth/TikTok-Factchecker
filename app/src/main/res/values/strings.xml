@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FactPill Live</string>
+    <string name="accessibility_service_label">FactPill Live Chat Reader</string>
+    <string name="accessibility_service_description">Reads scrolling TikTok Live comments so you can tap any claim to fact-check it from the floating pill. All comment data stays on your device.</string>
+</resources>
